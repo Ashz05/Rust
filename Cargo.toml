@@ -7,5 +7,9 @@ edition = "2024"
 name = "rs_variables"
 path = "src/rs_variables/rs_variables.rs"
 
+[[bin]]
+name = "rs_datatypes"
+path = "src/rs_datatypes/rs_datatypes.rs"
+
 [dependencies]
 
