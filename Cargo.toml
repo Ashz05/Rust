@@ -11,5 +11,14 @@ path = "src/rs_variables/rs_variables.rs"
 name = "rs_datatypes"
 path = "src/rs_datatypes/rs_datatypes.rs"
 
+[[bin]]
+name = "rs_constants"
+path = "src/rs_constants/rs_constants.rs"
+
+
+[[bin]]
+name = "rs_operators"
+path = "src/rs_operators/rs_operators.rs"
+
 [dependencies]
 
