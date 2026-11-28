@@ -3,4 +3,9 @@ name = "rust_start"
 version = "0.1.0"
 edition = "2024"
 
+[[bin]]
+name = "rs_variables"
+path = "src/rs_variables/rs_variables.rs"
+
 [dependencies]
+
