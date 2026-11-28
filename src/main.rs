@@ -1,1 +1,3 @@
-fn main(){println!("Welcome to Rust Programming!");}
+fn main(){
+    
+    println!("Welcome to Rust Programming!");}
