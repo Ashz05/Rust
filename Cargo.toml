@@ -20,5 +20,10 @@ path = "src/rs_constants/rs_constants.rs"
 name = "rs_operators"
 path = "src/rs_operators/rs_operators.rs"
 
+
+[[bin]]
+name = "rs_booleans"
+path = "src/rs_booleans/rs_bool.rs"
+
 [dependencies]
 
