@@ -1,29 +1,19 @@
+bin = [
+    { name = "rs_variables",    path = "src/rs_variables/rs_variables.rs" },
+    { name = "rs_datatypes",    path = "src/rs_datatypes/rs_datatypes.rs" },
+    { name = "rs_constants",    path = "src/rs_constants/rs_constants.rs" },
+    { name = "rs_operators",    path = "src/rs_operators/rs_operators.rs" },
+    { name = "rs_booleans",     path = "src/rs_booleans/rs_bool.rs" },
+    { name = "rs_conditionals", path = "src/rs_conditionals/rs_ifelse.rs" },
+    {name = "rs_match", path= "src/rs_match/rs_match.rs"},
+    {name = "rs_loops" , path = "src/rs_loops/rs_loop.rs"},
+]
+
 [package]
 name = "rust_start"
 version = "0.1.0"
 edition = "2024"
 
-[[bin]]
-name = "rs_variables"
-path = "src/rs_variables/rs_variables.rs"
-
-[[bin]]
-name = "rs_datatypes"
-path = "src/rs_datatypes/rs_datatypes.rs"
-
-[[bin]]
-name = "rs_constants"
-path = "src/rs_constants/rs_constants.rs"
-
-
-[[bin]]
-name = "rs_operators"
-path = "src/rs_operators/rs_operators.rs"
-
-
-[[bin]]
-name = "rs_booleans"
-path = "src/rs_booleans/rs_bool.rs"
 
 [dependencies]
 
