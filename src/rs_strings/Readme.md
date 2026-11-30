@@ -12,4 +12,4 @@ we will mostly work with the `String` type because it is more flexible and can b
  let text2 = String::from("Hello World");
 ```
 
-see the code snippet file (rs_string.rs) to get more info about string.
+see the code snippet file (rs_string.rs) to get more info about strings
