@@ -9,6 +9,7 @@ bin = [
     {name = "rs_loops" , path = "src/rs_loops/rs_loop.rs"},
     {name = "rs_func" , path = "src/rs_functions/rs_function.rs"},
     {name = "rs_scope", path = "src/rs_functions/rs_scope.rs"},
+    {name = "rs_strings",path= "src/rs_strings/rs_strings.rs"}
 ]
 
 [package]
