@@ -11,6 +11,9 @@ bin = [
     {name = "rs_scope", path = "src/rs_functions/rs_scope.rs"},
     {name = "rs_strings",path= "src/rs_strings/rs_strings.rs"},
     {name = "rs_ownership", path = "src/rs_ownership/rs_ownership.rs"},
+    {name = "rs_borrow", path = "src/rs_ownership/rs_borrowing.rs"},
+    {name = "rs_datastructures", path = "src/rs_datastructures/rs_datastructures.rs"},
+
 ]
 
 [package]
