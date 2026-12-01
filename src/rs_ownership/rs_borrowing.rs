@@ -11,6 +11,14 @@ fn borrow_location(){
 
     println!("Memory location of a: {:p}",&x);
     println!("Memory location of b: {:p}",&y); //now b has same value, this memory location / ownership and borrowing works with only String datatype;
+    /*
+    Why Borrowing is Important:
+    Borrowing helps you reuse values safely, without giving them away.
+        -It lets you use values without taking ownership
+        -It avoids cloning, which can be slow for large data
+        -It makes your programs safer and faster
+
+ */
 }
 
 fn clone_location(){
