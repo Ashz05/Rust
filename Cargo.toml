@@ -13,6 +13,7 @@ bin = [
     {name = "rs_ownership", path = "src/rs_ownership/rs_ownership.rs"},
     {name = "rs_borrow", path = "src/rs_ownership/rs_borrowing.rs"},
     {name = "rs_datastructures", path = "src/rs_datastructures/rs_datastructures.rs"},
+    {name = "rs_arrays", path = "src/rs_datastructures/rs_arrays.rs"},
 
 ]
 
